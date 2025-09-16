@@ -1,0 +1,8 @@
+John Doe
+MSc Computer Science
+Experience:
+- AI Engineer at XYZ (3 years)
+Skills:
+- Python, TensorFlow, SQL
+Projects:
+- Built NLP chatbot using BERT
